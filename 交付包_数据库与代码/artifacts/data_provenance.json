@@ -1,0 +1,113 @@
+{
+  "revision": "ab79e53",
+  "files": [
+    {
+      "subject": "S002",
+      "sha256": "50c8139816ad0c50cc56682aa9a3c0f8eb4e455203b3cda4621d108b46f65987",
+      "bytes": 139559916,
+      "epochs": 742
+    },
+    {
+      "subject": "S003",
+      "sha256": "cb6456cb785e90bf5a2a13bad6a8ce02468baeed51697183259449f2f6895662",
+      "bytes": 142195459,
+      "epochs": 828
+    },
+    {
+      "subject": "S004",
+      "sha256": "9e4f9b7f2da58eaa0aa959e38a12c19d813a90d8c3924da619e9cf2864b48e47",
+      "bytes": 139704068,
+      "epochs": 560
+    },
+    {
+      "subject": "S005",
+      "sha256": "37eed33f1ee330d9d0ed95b1873f08890c9067731a6bc49e67a67df6076ed943",
+      "bytes": 137313612,
+      "epochs": 610
+    },
+    {
+      "subject": "S008",
+      "sha256": "1257cf4442b37e9a99843842d04ad4da1e5e1ffb1a3693c079230b3b590aa056",
+      "bytes": 141525762,
+      "epochs": 747
+    },
+    {
+      "subject": "S009",
+      "sha256": "676722501c750a0d23c4abfa1277d9f0c6c45516276328f2723b968e48fcd95b",
+      "bytes": 136973175,
+      "epochs": 807
+    },
+    {
+      "subject": "S010",
+      "sha256": "be9775b4ca8cba755d9100ae2fd59f42b1e57786c5b8195626d7ce6388a4de67",
+      "bytes": 148903788,
+      "epochs": 824
+    },
+    {
+      "subject": "S011",
+      "sha256": "522b4122d80d436bf34d3ab23f84fe0146a3ba4625466302974d46a5d82023f3",
+      "bytes": 143221490,
+      "epochs": 749
+    },
+    {
+      "subject": "S012",
+      "sha256": "91a43c5460604c23f27e7797511f946807236d51735c09b6e2030808c3f90288",
+      "bytes": 157300648,
+      "epochs": 622
+    },
+    {
+      "subject": "S013",
+      "sha256": "1727ddd39d477b03a492d0dd06e60f56d68501fe69c7f55af68bc34b62388503",
+      "bytes": 142428302,
+      "epochs": 785
+    },
+    {
+      "subject": "S014",
+      "sha256": "c1867c0496cd3b1613e11df15093e639fa8a9a61e56d510784aff0ae494f6401",
+      "bytes": 126762590,
+      "epochs": 796
+    },
+    {
+      "subject": "S015",
+      "sha256": "3c8088d98216279abd01eff8c9c11f46647c00509e06ea6597742deb197d9ad2",
+      "bytes": 165137222,
+      "epochs": 772
+    },
+    {
+      "subject": "S016",
+      "sha256": "b5ae3ad9d13e63d885fe87345bfabb310501871ccb3e420d5d5108ebfbb8ecc0",
+      "bytes": 142744906,
+      "epochs": 836
+    },
+    {
+      "subject": "S017",
+      "sha256": "107603c7a42460852ffa560eac74443de50f0ace346fff415a84ae77fb83b17a",
+      "bytes": 149921482,
+      "epochs": 731
+    },
+    {
+      "subject": "S018",
+      "sha256": "b5a87465843b88002077682b5a45ad69ad264dc4ae61bafe7add021d70801677",
+      "bytes": 139733619,
+      "epochs": 821
+    },
+    {
+      "subject": "S019",
+      "sha256": "1a7ef3f90278cbdc3c87229cd65a342656259d849ee800539e985e0ff2cac4ca",
+      "bytes": 130163980,
+      "epochs": 589
+    },
+    {
+      "subject": "S020",
+      "sha256": "624a8b18f4e70fa0af7f16567e95f61b3290065c4b04d7e4bbf4c511737f9429",
+      "bytes": 130466266,
+      "epochs": 683
+    },
+    {
+      "subject": "S021",
+      "sha256": "a42968e47e5e44c4b34104100b5950fb2c7c2b534fb0e5f4a0410d235503d460",
+      "bytes": 143637101,
+      "epochs": 796
+    }
+  ]
+}

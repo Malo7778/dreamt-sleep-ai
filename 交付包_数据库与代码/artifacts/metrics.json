@@ -1,0 +1,224 @@
+{
+  "architecture": "2-layer 4-head TransformerEncoder; 30 second-statistic tokens; 64 hidden",
+  "parameter_count": 71429,
+  "train_subjects": [
+    "S002",
+    "S003",
+    "S004",
+    "S008",
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016"
+  ],
+  "validation_subjects": [
+    "S005",
+    "S017",
+    "S018"
+  ],
+  "test_subjects": [
+    "S019",
+    "S020",
+    "S021"
+  ],
+  "split_epochs": [
+    9068,
+    2162,
+    2068
+  ],
+  "selected_epoch": 12,
+  "seed": 42,
+  "device": "cpu",
+  "stage_order": [
+    "W",
+    "N1",
+    "N2",
+    "N3",
+    "R"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.3456146568782958,
+      "val_macro_f1": 0.2720184261052091
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1974967433641701,
+      "val_macro_f1": 0.28223708875216197
+    },
+    {
+      "epoch": 3,
+      "loss": 1.1374511130854166,
+      "val_macro_f1": 0.2749239975176824
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0907685117780452,
+      "val_macro_f1": 0.28609910814882555
+    },
+    {
+      "epoch": 5,
+      "loss": 1.0543262722421756,
+      "val_macro_f1": 0.2918753159691484
+    },
+    {
+      "epoch": 6,
+      "loss": 1.0213705012595333,
+      "val_macro_f1": 0.28642077678958255
+    },
+    {
+      "epoch": 7,
+      "loss": 1.0028738881924313,
+      "val_macro_f1": 0.26443006966494464
+    },
+    {
+      "epoch": 8,
+      "loss": 0.9742760562560187,
+      "val_macro_f1": 0.28196489244700595
+    },
+    {
+      "epoch": 9,
+      "loss": 0.9621303857661156,
+      "val_macro_f1": 0.29354674635745504
+    },
+    {
+      "epoch": 10,
+      "loss": 0.9360004119742638,
+      "val_macro_f1": 0.2944564712402594
+    },
+    {
+      "epoch": 11,
+      "loss": 0.9240539450449832,
+      "val_macro_f1": 0.2925990608389106
+    },
+    {
+      "epoch": 12,
+      "loss": 0.909360294174822,
+      "val_macro_f1": 0.3126198084331899
+    },
+    {
+      "epoch": 13,
+      "loss": 0.8972813632712261,
+      "val_macro_f1": 0.3074688539698006
+    },
+    {
+      "epoch": 14,
+      "loss": 0.8861876695125598,
+      "val_macro_f1": 0.2972126188312564
+    },
+    {
+      "epoch": 15,
+      "loss": 0.8641370264612004,
+      "val_macro_f1": 0.2776981309734611
+    },
+    {
+      "epoch": 16,
+      "loss": 0.8524536209375678,
+      "val_macro_f1": 0.2763413279012158
+    },
+    {
+      "epoch": 17,
+      "loss": 0.8376946181624169,
+      "val_macro_f1": 0.28248830256869134
+    },
+    {
+      "epoch": 18,
+      "loss": 0.8292316170742083,
+      "val_macro_f1": 0.29669958632952176
+    }
+  ],
+  "test": {
+    "balanced_accuracy": 0.31071958347841433,
+    "macro_f1_all_five_stages": 0.3018666114990832,
+    "classification_report": {
+      "W": {
+        "precision": 0.620583717357911,
+        "recall": 0.5219638242894057,
+        "f1-score": 0.5670175438596491,
+        "support": 774.0
+      },
+      "N1": {
+        "precision": 0.2299168975069252,
+        "recall": 0.3656387665198238,
+        "f1-score": 0.282312925170068,
+        "support": 227.0
+      },
+      "N2": {
+        "precision": 0.5380507343124166,
+        "recall": 0.49326805385556916,
+        "f1-score": 0.5146871008939975,
+        "support": 817.0
+      },
+      "N3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 30.0
+      },
+      "R": {
+        "precision": 0.1254125412541254,
+        "recall": 0.17272727272727273,
+        "f1-score": 0.14531548757170173,
+        "support": 220.0
+      },
+      "accuracy": 0.44874274661508706,
+      "macro avg": {
+        "precision": 0.30279277808627564,
+        "recall": 0.31071958347841433,
+        "f1-score": 0.3018666114990832,
+        "support": 2068.0
+      },
+      "weighted avg": {
+        "precision": 0.4834144787128854,
+        "recall": 0.44874274661508706,
+        "f1-score": 0.46200453658469254,
+        "support": 2068.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        404,
+        159,
+        159,
+        2,
+        50
+      ],
+      [
+        52,
+        83,
+        70,
+        2,
+        20
+      ],
+      [
+        142,
+        86,
+        403,
+        0,
+        186
+      ],
+      [
+        11,
+        0,
+        10,
+        0,
+        9
+      ],
+      [
+        42,
+        33,
+        107,
+        0,
+        38
+      ]
+    ]
+  },
+  "limitations": "Small-cohort research baseline, uncalibrated confidence; not evidence of improvement over random forest or sleep improvement.",
+  "training_stage_counts_note": "Class labels are heavily imbalanced; inspect per-stage support and recall. Validation split lacks REM.",
+  "evaluation_protocol": "A six-subject pilot was explored first. Final training expanded to 18 subjects, with fresh final test subjects S019/S020/S021. Final hyperparameters were not tuned after final test evaluation."
+}
