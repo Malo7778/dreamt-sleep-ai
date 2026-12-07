@@ -1,0 +1,794 @@
+{
+  "trained_at_utc": "2026-12-07T11:21:15.692412+00:00",
+  "dataset": {
+    "name": "BIDSleep",
+    "version": "1.0.1",
+    "source": "https://physionet.org/content/bidsleep-dataset/1.0.1/",
+    "doi": "10.13026/rees-1092",
+    "license": "ODC Attribution 1.0",
+    "license_url": "https://opendatacommons.org/licenses/by/1-0/",
+    "labels": "expert_label",
+    "checksums_sha256": "13333dff4d4640167435188bc6019c1782684b96d09838cb7e7b3ad005a51460"
+  },
+  "architecture": {
+    "layers": 2,
+    "heads": 4,
+    "hidden": 64,
+    "feedforward": 128,
+    "parameters": 68293
+  },
+  "config": {
+    "epoch_seconds": 30,
+    "context_epochs": 11,
+    "channels": [
+      "HR"
+    ],
+    "statistics": [
+      "mean",
+      "std",
+      "min",
+      "max"
+    ],
+    "stage_order": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "R"
+    ],
+    "seed": 42,
+    "epochs": 16,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "threads": 4,
+    "optimizer": "AdamW",
+    "training_class_counts": {
+      "W": 2876,
+      "N1": 2153,
+      "N2": 10434,
+      "N3": 4839,
+      "R": 7224
+    },
+    "device": "cpu",
+    "python": "3.14.6",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "recordings": [
+    {
+      "split": "train",
+      "recording": "Bidslab43/1",
+      "eligible_epochs": 1024,
+      "sha256": {
+        "Bidslab43/1/hr.csv": "7dd1e93c3b4648930e7a0d27b22aec5e2c7cd18662f9fb4b0434c6765249b062",
+        "Bidslab43/1/labels.mat": "9a5b73e3c36c852ba5df023ece810e39f292f68fbea7f8488ecf1caa03b995fe"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab36/1",
+      "eligible_epochs": 773,
+      "sha256": {
+        "Bidslab36/1/hr.csv": "820f9184ec0ff5097543da2cd7a94d4e2da2c045241081014a747eb9529ecd76",
+        "Bidslab36/1/labels.mat": "a564fe08268f24d472a7540afb89a05e3b2137faeacf96a29e187e7e504cb30b"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab38/1",
+      "eligible_epochs": 695,
+      "sha256": {
+        "Bidslab38/1/hr.csv": "d6a3e5de4c63c5c1c4e371759f72b2b44c5c6d9cb0551591d041c4e1709ecfe1",
+        "Bidslab38/1/labels.mat": "5b5f3d1267cf8db823febb723a5b412ef0b786ab10e31d33eb93a864d970890a"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab14/1",
+      "eligible_epochs": 1070,
+      "sha256": {
+        "Bidslab14/1/hr.csv": "c4600bdfb2b0a94a4c975b3f83a39aba431926f5de4e5049903c299b38e3a4d9",
+        "Bidslab14/1/labels.mat": "c071ef4a7f0a431f782c7f756b4e23537045d34e2ec3fdaa95d13e05d37d1781"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab34/1",
+      "eligible_epochs": 789,
+      "sha256": {
+        "Bidslab34/1/hr.csv": "ffcde493f4446e0ded75f9e0679fbe0396a698ab3f193641c4d516e2de184ea6",
+        "Bidslab34/1/labels.mat": "8d450638fb260f566848f3ff5b578c1d6b0a31a6e326ece4866e2404f78927e6"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab13/1",
+      "eligible_epochs": 1071,
+      "sha256": {
+        "Bidslab13/1/hr.csv": "40c079cc030fa121cfc115155a6b3396fdf60f25e724aa1ad007f19172efeed7",
+        "Bidslab13/1/labels.mat": "c779617f84baf8a69b6c604bb2439b7491e0e68c262d2ffa4e506df412d94021"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab44/1",
+      "eligible_epochs": 1080,
+      "sha256": {
+        "Bidslab44/1/hr.csv": "7680fd7457bce3bd93de9de8799a50127217778a377bc9aa92b0081b3a7593e5",
+        "Bidslab44/1/labels.mat": "4675227db97583707a3fb3c4d92d4bc14c855a0db81172d30565b0bf6aa4ef83"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab55/1",
+      "eligible_epochs": 765,
+      "sha256": {
+        "Bidslab55/1/hr.csv": "3684eb80c49ada87008b61e9902c6b0d7462b9462626b89ee252930451c3cbf6",
+        "Bidslab55/1/labels.mat": "12648b4d250d444925b7e277144c7d16bdbab918f20cdb2ac2eb69b5eabb49cb"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab16/1",
+      "eligible_epochs": 847,
+      "sha256": {
+        "Bidslab16/1/hr.csv": "2c38b53f99391f1d4a69254c1431af5020d927eee516f416ea411dfd6b064f18",
+        "Bidslab16/1/labels.mat": "307d3855dbf41482f2ff0cab319e6cfb1b376a2a382722726cee0887056db2a7"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab06/1",
+      "eligible_epochs": 833,
+      "sha256": {
+        "Bidslab06/1/hr.csv": "195706d866dce36ca8465e5c95063bfa0eb3c4af9b45e1a2a91e40f437b1134f",
+        "Bidslab06/1/labels.mat": "c51291f31b1f9abeb4a0b52c47ac880d77128f2b19087af8a190b32161e3dc37"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab51/1",
+      "eligible_epochs": 938,
+      "sha256": {
+        "Bidslab51/1/hr.csv": "4aea11c6c31ad07c6983df8703a2e0fa4ac9acdd4dcfd9e448c01acd0836f276",
+        "Bidslab51/1/labels.mat": "5a292772a43c381494ea047eb9a84bb9b60b51668e983c45bc67375251459aa2"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab07/1",
+      "eligible_epochs": 1066,
+      "sha256": {
+        "Bidslab07/1/hr.csv": "ac8c232523739cd12901639b7e249e4fad4e40a44d04d370b5528636b6e7900d",
+        "Bidslab07/1/labels.mat": "c9fb276dd9fc82939c50954dfcc1dfe7cb86fc3ca76bb5a5fecc6a542542345c"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab63/1",
+      "eligible_epochs": 682,
+      "sha256": {
+        "Bidslab63/1/hr.csv": "12483e2049c439f62862953c3c073f0a0d07b747fb773c17483619de1e2dd0b8",
+        "Bidslab63/1/labels.mat": "bb846b6e884a8dc08d509eb972877463dce66a91689dfd5a3399b0e711a85444"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab40/1",
+      "eligible_epochs": 1107,
+      "sha256": {
+        "Bidslab40/1/hr.csv": "b04369443edc81cdceb04192c0e6fd7b51017717fa441e0d4cac58e491390b2b",
+        "Bidslab40/1/labels.mat": "d82910a6955d015c157f562c254e8d5db88a011d0022d79eff3951d873f4581d"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab15/1",
+      "eligible_epochs": 748,
+      "sha256": {
+        "Bidslab15/1/hr.csv": "d0f64412a4713d5908d74e725eea8c249b44d503556207b2d70b567a0403dc2a",
+        "Bidslab15/1/labels.mat": "cff6c42502149f1f614cce4dfebdb7c4875b49f94c502bb8960b6c76dc133723"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab49/1",
+      "eligible_epochs": 840,
+      "sha256": {
+        "Bidslab49/1/hr.csv": "452849b238e5a4cd3bce2ff495ecf91ba6e208e86d98e7ca40b8475253ea3fd6",
+        "Bidslab49/1/labels.mat": "1ce544bfadd4e9f6cf7981ec008c8425c072bcae6e044a47f28bfaa9cffd3cb9"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab42/1",
+      "eligible_epochs": 754,
+      "sha256": {
+        "Bidslab42/1/hr.csv": "53b830d1b440a626f24c33ec118ba48cf3b7735bac37094628a4c43270efd321",
+        "Bidslab42/1/labels.mat": "6fb19e99f8674e8fdfffa9e449362de9aceb9ef067f31b05646cdca5d032a766"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab68/1",
+      "eligible_epochs": 771,
+      "sha256": {
+        "Bidslab68/1/hr.csv": "c3ec0c5fe9f2e427a94c7e124ff0b933e2bdcc054974af47c4d3176967f53c0f",
+        "Bidslab68/1/labels.mat": "d94d557f2d5cba082a999b11c31f99f23e408b6d05b0e57417edef9721aabc81"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab30/1",
+      "eligible_epochs": 836,
+      "sha256": {
+        "Bidslab30/1/hr.csv": "d37ca0de2536b6cd92cf264d96524f1e8cce355c46a68d6a51bf632e658be857",
+        "Bidslab30/1/labels.mat": "e84961d95433d3cbc43c8fb2a220aa901d4dcb55e483ef44ee0674cc940d93aa"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab45/1",
+      "eligible_epochs": 833,
+      "sha256": {
+        "Bidslab45/1/hr.csv": "7dfa616fbd60162c5142780557282fe706c55083c551230428f426a9b0f90d02",
+        "Bidslab45/1/labels.mat": "ce349c7c82a455d0cbc5716e1b333476313de0c927d64fafaf44ed6f3b088109"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab66/1",
+      "eligible_epochs": 927,
+      "sha256": {
+        "Bidslab66/1/hr.csv": "f0baf6f05905988faa95e4100193a3dcbd3a42eac5dec4f8dc1ec311980d3ffa",
+        "Bidslab66/1/labels.mat": "235a7780ef1a7c5c5f74128d61b74da9068e1a068b533effd9330a958294127b"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab47/1",
+      "eligible_epochs": 929,
+      "sha256": {
+        "Bidslab47/1/hr.csv": "eb13af7680a5d2bcf6d519c910e9cfcdd0485689e3b52e8bf6babe11d67db5e6",
+        "Bidslab47/1/labels.mat": "a79f7ca5fdab7048d51cb8e97b8772ec74ce882797e2fc2726adc78a6b5ea446"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab52/1",
+      "eligible_epochs": 889,
+      "sha256": {
+        "Bidslab52/1/hr.csv": "23892b5e39349ac0b6372a67af6dea4ec09da676e6f05dc82f6f8ea65620dfe1",
+        "Bidslab52/1/labels.mat": "4b5407563bf0cf8e5df2ee628a757f7b684e24ea4dd28560bc664793e957bbd7"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab39/1",
+      "eligible_epochs": 812,
+      "sha256": {
+        "Bidslab39/1/hr.csv": "d2e84effe86e6881a1e59bbce4159f9066d8d6a59e85cc9d0c3b4c91019eb5cc",
+        "Bidslab39/1/labels.mat": "eff22be008ab3f880efbc009e9ca43f9d24088bdfcb802fd2b998250d32e61f1"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab32/1",
+      "eligible_epochs": 975,
+      "sha256": {
+        "Bidslab32/1/hr.csv": "9e5483ae8acb3f4f860453e4f18aecb28a20d3f629179e5aa62944b7ea3b08b4",
+        "Bidslab32/1/labels.mat": "4fe61477c6c6490b8ba3e622c2461ea2f912b9b51fedcad2e252bbe9f93d335f"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab35/1",
+      "eligible_epochs": 841,
+      "sha256": {
+        "Bidslab35/1/hr.csv": "61f54c19e5feddfb505c5be57d75f0aadeec59f130ab09c3e17c4a1b5f3f657a",
+        "Bidslab35/1/labels.mat": "90f856fd53519d0b7176b28dd8a0757866465d6df3d73439e1baa46245485185"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab56/1",
+      "eligible_epochs": 907,
+      "sha256": {
+        "Bidslab56/1/hr.csv": "b5f20d0ef1224994ab0a40acb2582ea557735a16cb2719a14c50b4cbad66645b",
+        "Bidslab56/1/labels.mat": "8772218b5c516877cf04d2174413a8bb3d9d43f08f728ab4b9f9da5097a01984"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab64/1",
+      "eligible_epochs": 850,
+      "sha256": {
+        "Bidslab64/1/hr.csv": "118abed82aadad2d82ca5eadafd7e76cde0f78f783a5ccbc895974d4c40fd5d9",
+        "Bidslab64/1/labels.mat": "fd88672c254a37737cca7c068bebf29c39433a01a9930beb29af2f9c746db3cb"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab00/1",
+      "eligible_epochs": 933,
+      "sha256": {
+        "Bidslab00/1/hr.csv": "2cc2e3f4249304ac93275ae7f886933b154e4c9567863375f693812a7f364c7b",
+        "Bidslab00/1/labels.mat": "c7827450d4b881c03430f3f52c46793ec1d33c9656aec66b2a497250e62ab27a"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab31/1",
+      "eligible_epochs": 783,
+      "sha256": {
+        "Bidslab31/1/hr.csv": "736f27b32b1269427bf312156a42bd15924f1c2f204923929151fb72795e6eca",
+        "Bidslab31/1/labels.mat": "267abd357aeb0ead0808edc42e388a76b253c5d7d56a2258e57480decda61e18"
+      }
+    },
+    {
+      "split": "train",
+      "recording": "Bidslab20/1",
+      "eligible_epochs": 1158,
+      "sha256": {
+        "Bidslab20/1/hr.csv": "1357496f42c00975c9ac0a3a615e9c56ecc307b8943c434e99242abbb49f9733",
+        "Bidslab20/1/labels.mat": "b8cba67da1b044450ec193644041642d9fd0ea3723903df28a1cd09052a342b8"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab62/1",
+      "eligible_epochs": 763,
+      "sha256": {
+        "Bidslab62/1/hr.csv": "2617eff5a1eff07b358d29d2902b711430f6b5fcd7e9f2808f16259580d1f270",
+        "Bidslab62/1/labels.mat": "1e219c2f3642d10f27ea83af1926add09b15680c0182251a1a458c0ddf74c885"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab17/1",
+      "eligible_epochs": 939,
+      "sha256": {
+        "Bidslab17/1/hr.csv": "a9765b12720938b62724b05d5888fcfe749732f68eede39c1df9d3b196650eca",
+        "Bidslab17/1/labels.mat": "c284cdd10f7fd4657e2b3a7ef10ca3ea8efb85abcea240889d42c9b6804b877f"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab53/1",
+      "eligible_epochs": 692,
+      "sha256": {
+        "Bidslab53/1/hr.csv": "0a1bb349986fe94ec653022348b36aee0f1cb0aed780c8e87dc2d231f19da52c",
+        "Bidslab53/1/labels.mat": "120d631daf4a8e7e0611b06a542b49ed0ececfabc139e2b471f0e58004608f76"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab65/1",
+      "eligible_epochs": 606,
+      "sha256": {
+        "Bidslab65/1/hr.csv": "869f6d18cdcab0f57b11d3102e9f8542bce49abeaa611a999ca6133448843804",
+        "Bidslab65/1/labels.mat": "c4c00c9949d54fa7e99618bae9a07c9c171dd5058aafe41843f08fc4f852bba4"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab02/1",
+      "eligible_epochs": 868,
+      "sha256": {
+        "Bidslab02/1/hr.csv": "cc2fce72502477de870e2aff4c5ee15fbac0a350472cb69d6566efc0779ae4bf",
+        "Bidslab02/1/labels.mat": "a80e26c376b2df4e5c488672108cfe873a07ba8b04a7b55f9ed4d027a244c0cd"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab41/1",
+      "eligible_epochs": 845,
+      "sha256": {
+        "Bidslab41/1/hr.csv": "8c639721fca8d355f01fcac01606c8ea921a779f4d2b4b95a4b3a221036c3475",
+        "Bidslab41/1/labels.mat": "4a8b2d462e87e04d469b10fc9fbd7e160bab1f334cc339685f7b7cb1887fe52e"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab08/1",
+      "eligible_epochs": 830,
+      "sha256": {
+        "Bidslab08/1/hr.csv": "f30b26c92b357451017e8893d519c38fe8178ccc9e9ceeab0a3340d3b7ac5000",
+        "Bidslab08/1/labels.mat": "cd926569c41a2589d3079086daa0af4ea163be5221478d9d7552d840f7e4d9dd"
+      }
+    },
+    {
+      "split": "validation",
+      "recording": "Bidslab50/1",
+      "eligible_epochs": 761,
+      "sha256": {
+        "Bidslab50/1/hr.csv": "dd64f1f1a0020a03dd325ce1c7e29224742cce8e29c9df176336825286120094",
+        "Bidslab50/1/labels.mat": "611ce7d278fc54bb8a7eb01baa877bc8804598b5c8917f5081ea91b637d600a3"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab09/1",
+      "eligible_epochs": 891,
+      "sha256": {
+        "Bidslab09/1/hr.csv": "9345ccf23d8d694707c6073cdf44513bdeb8fdeabbbd2955f4990699c9a1336d",
+        "Bidslab09/1/labels.mat": "33b0fcd6127942c0e3831d646a268a52b72d36709e60dcade8b0324860f324d2"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab11/1",
+      "eligible_epochs": 1082,
+      "sha256": {
+        "Bidslab11/1/hr.csv": "c53aa4b9ec6b10ee7713120cb4961434a0654958c82911b152aba3e547f41885",
+        "Bidslab11/1/labels.mat": "e1435da337c6e6836df9184b98456d37267f033b59cfe4e32098389151160a2a"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab18/1",
+      "eligible_epochs": 667,
+      "sha256": {
+        "Bidslab18/1/hr.csv": "b7173f136855865b1c76ae50f1ea56ea99cff7301fe7508bfff5d6e12b807b16",
+        "Bidslab18/1/labels.mat": "5385772f2c66cf50f39f670170e5e043813ec42a897132a3f12de58b8d2935b1"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab19/1",
+      "eligible_epochs": 834,
+      "sha256": {
+        "Bidslab19/1/hr.csv": "d00435b833c17930d1c99d77366a9b3050c0888c3409a5e31967ee126ec4eaf4",
+        "Bidslab19/1/labels.mat": "c01592ee0e7b0f0fbfbb4dd6cb0f9646b8a3b0c1cddf3cd2555150743d988440"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab22/1",
+      "eligible_epochs": 607,
+      "sha256": {
+        "Bidslab22/1/hr.csv": "24fcba3c9997b2dd5e990d19224b8a51b3784b815d24b68534278883f095acbd",
+        "Bidslab22/1/labels.mat": "505a127cb036ae15dc48d7fd67392604a28a81ce2c5ca97f21042c77891fe568"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab01/1",
+      "eligible_epochs": 859,
+      "sha256": {
+        "Bidslab01/1/hr.csv": "44f440b463666b4b557ae4ca72eedd40dd6097301b74ab0c0a98485b6f2d4dd1",
+        "Bidslab01/1/labels.mat": "92aa811bb706527c70f27593585dae1b03ea71fa279fcac7d2c68bef536003da"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab10/1",
+      "eligible_epochs": 1020,
+      "sha256": {
+        "Bidslab10/1/hr.csv": "6bd27f2ebdcbc6977378b37da7c93178592ee4f49f5d6d100ea0db3c2e5707ff",
+        "Bidslab10/1/labels.mat": "823916aae9a70c4f891b3b748c208536b5af13d52fda621e43e7609d8db090df"
+      }
+    },
+    {
+      "split": "test",
+      "recording": "Bidslab60/1",
+      "eligible_epochs": 840,
+      "sha256": {
+        "Bidslab60/1/hr.csv": "f3e95e2fce08d75571f4da8c39f9fc49e1ce4f27f988614c854e18b0def551a8",
+        "Bidslab60/1/labels.mat": "dbc74b8890bee9ab19cff85a47dfece92a566abe345550d0f8e21fbffa136653"
+      }
+    }
+  ],
+  "split_epochs": {
+    "train": 27526,
+    "validation": 6304,
+    "test": 6800
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.4012672318489254,
+      "validation_macro_f1": 0.3621639159533005
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.337574615023263,
+      "validation_macro_f1": 0.40638566744088306
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.316425708164303,
+      "validation_macro_f1": 0.4201993859775947
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2928495716149573,
+      "validation_macro_f1": 0.405416139613101
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2811133875530196,
+      "validation_macro_f1": 0.3949973471474587
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.271400173623522,
+      "validation_macro_f1": 0.41980693524826895
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.2652326622891372,
+      "validation_macro_f1": 0.4042554796597586
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.251673221830659,
+      "validation_macro_f1": 0.3954542944080949
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.2465218913976963,
+      "validation_macro_f1": 0.41076936972539224
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.2367831299075085,
+      "validation_macro_f1": 0.4102366367399889
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.2294476563558236,
+      "validation_macro_f1": 0.395602798980744
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.2187956642777145,
+      "validation_macro_f1": 0.4206973918962369
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.210772378165942,
+      "validation_macro_f1": 0.39697841227637215
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.2062335996046443,
+      "validation_macro_f1": 0.4294108623328592
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.198553908116369,
+      "validation_macro_f1": 0.41116555699195506
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.1882230997484005,
+      "validation_macro_f1": 0.4072416667437052
+    }
+  ],
+  "selected_epoch": 14,
+  "validation": {
+    "accuracy": 0.47906091370558374,
+    "balanced_accuracy": 0.44092389053749786,
+    "macro_f1": 0.4294108623328592,
+    "per_stage": {
+      "W": {
+        "precision": 0.4302788844621514,
+        "recall": 0.3769633507853403,
+        "f1": 0.4018604651162791,
+        "support": 573
+      },
+      "N1": {
+        "precision": 0.16901408450704225,
+        "recall": 0.24489795918367346,
+        "f1": 0.2,
+        "support": 343
+      },
+      "N2": {
+        "precision": 0.5306615161757605,
+        "recall": 0.42318059299191374,
+        "f1": 0.4708654670094259,
+        "support": 2597
+      },
+      "N3": {
+        "precision": 0.5142690739662201,
+        "recall": 0.5962187711006077,
+        "f1": 0.5522201375859912,
+        "support": 1481
+      },
+      "R": {
+        "precision": 0.4864864864864865,
+        "recall": 0.5633587786259542,
+        "f1": 0.5221082419526,
+        "support": 1310
+      }
+    },
+    "confusion_matrix": [
+      [
+        216,
+        71,
+        143,
+        44,
+        99
+      ],
+      [
+        59,
+        84,
+        107,
+        20,
+        73
+      ],
+      [
+        127,
+        182,
+        1099,
+        680,
+        509
+      ],
+      [
+        26,
+        45,
+        429,
+        883,
+        98
+      ],
+      [
+        74,
+        115,
+        293,
+        90,
+        738
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.4672058823529412,
+    "balanced_accuracy": 0.4059448837163096,
+    "macro_f1": 0.4071176320954294,
+    "per_stage": {
+      "W": {
+        "precision": 0.4116504854368932,
+        "recall": 0.3475409836065574,
+        "f1": 0.3768888888888889,
+        "support": 610
+      },
+      "N1": {
+        "precision": 0.1522633744855967,
+        "recall": 0.16444444444444445,
+        "f1": 0.1581196581196581,
+        "support": 450
+      },
+      "N2": {
+        "precision": 0.47835738068812433,
+        "recall": 0.5074568288854003,
+        "f1": 0.49247762330984574,
+        "support": 2548
+      },
+      "N3": {
+        "precision": 0.43116185359301545,
+        "recall": 0.5245098039215687,
+        "f1": 0.47327681533357907,
+        "support": 1224
+      },
+      "R": {
+        "precision": 0.5948973242065961,
+        "recall": 0.48577235772357724,
+        "f1": 0.5348251748251748,
+        "support": 1968
+      }
+    },
+    "confusion_matrix": [
+      [
+        212,
+        92,
+        132,
+        35,
+        139
+      ],
+      [
+        45,
+        74,
+        179,
+        30,
+        122
+      ],
+      [
+        111,
+        127,
+        1293,
+        662,
+        355
+      ],
+      [
+        15,
+        14,
+        518,
+        642,
+        35
+      ],
+      [
+        132,
+        179,
+        581,
+        120,
+        956
+      ]
+    ]
+  },
+  "majority_class_test": {
+    "accuracy": 0.37470588235294117,
+    "balanced_accuracy": 0.2,
+    "macro_f1": 0.10902866923406077,
+    "per_stage": {
+      "W": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 610
+      },
+      "N1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 450
+      },
+      "N2": {
+        "precision": 0.37470588235294117,
+        "recall": 1.0,
+        "f1": 0.5451433461703038,
+        "support": 2548
+      },
+      "N3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1224
+      },
+      "R": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1968
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        610,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        450,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2548,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1224,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1968,
+        0,
+        0
+      ]
+    ]
+  },
+  "weights_sha256": "d72dbee84d0562784bbcbe11bf9ab80e46317b807c5f9c38499318a8dbf148a0"
+}

@@ -5,7 +5,8 @@
 | 入口 | 内容 |
 |---|---|
 | [睡眠工作台](index.html) | 打开预测 CSV、查看时间轴和导出报告 |
-| [DREAMT 模型评估](research.html) | Transformer 与随机森林的整体及分阶段指标 |
+| [本次训练与模型权重](training/README.md) | 可复现的 BIDSleep 心率 Transformer，含独立测试结果 |
+| [DREAMT 历史评估](research.html) | 交付包存档的 Transformer 与随机森林指标 |
 | [公开数据浏览](data.html) | 按来源与记录筛选睡眠阶段分布，下载数据 |
 | [数据库与代码](交付包_数据库与代码) | SQLite、Excel、分期标注、评估结果和重建脚本 |
 
