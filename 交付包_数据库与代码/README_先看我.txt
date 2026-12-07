@@ -8,8 +8,8 @@
 
 | 文件 | 怎么打开 | 里面是什么 |
 |---|---|---|
-| **真实睡眠数据库_可直接查看.xlsx** | 双击，用 Excel 打开 | 数据库的全部内容，9 个工作表：数据集来源、18 名受试者（含 SHA256）、F1/召回率表、混淆矩阵、训练曲线等。第一个工作表是"真实性说明" |
-| artifacts\mianyu_sleep.db | 用数据库软件打开（可选） | SQLite 数据库本体，8 张表 |
+| **真实睡眠数据库_可直接查看.xlsx** | 双击，用 Excel 打开 | 原 DREAMT 评估快照，9 个工作表：数据集来源、18 名受试者（含 SHA256）、F1/召回率表、混淆矩阵、训练曲线等。第一个工作表是"真实性说明" |
+| artifacts\mianyu_sleep.db | 用数据库软件打开（可选） | SQLite 数据库本体，含 DREAMT 评估和公开分期标注 |
 | artifacts\tables\evaluation_tables.md | 记事本打开 | 论文可直接用的 F1 / 召回率表 |
 
 ## 二、代码怎么跑起来（证明可复现）
@@ -50,3 +50,9 @@ python export_tables.py
 - 数据集与所有评估指标是**真实的**、可核验的。
 - 网站首页可拖动的时间轴和问答是**界面演示**，不参与训练、不写入数据库、不进入论文。
 - 小规模探索性研究，提升幅度有限，N3 召回为 0——这些局限已在表格与报告中如实标注。
+
+## 五、补充的公开睡眠分期标注
+
+SQLite 新增 open_sleep_sources、open_sleep_recordings、open_sleep_epochs。共 4 条记录、7,591 个 30 秒窗口。包含来自 [Sleep-EDF Expanded 1.0.0](https://doi.org/10.13026/C2X676) 和 [CAP Sleep Database 1.0.0](https://doi.org/10.13026/C2VC79) 的分期标注，两者均依 [ODC Attribution 1.0](https://opendatacommons.org/licenses/by/1-0/) 提供。来源表和附带 JSON 记录版本与许可，记录表保存原标注下载地址与 SHA-256。
+
+旧版 3、4 期合并为 N3，未评分及体动窗口排除。Sleep-EDF 保留原标注中的清醒窗口，CAP 时间从第一条分期事件起算。保留原标签代码及相对起点。补充数据只包含人工分期，不含原始生理信号，也不参与本交付包的 DREAMT 模型指标。Excel 为原 DREAMT 评估快照。运行原重建命令会一并载入补充标注。

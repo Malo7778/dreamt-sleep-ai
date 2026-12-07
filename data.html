@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="眠屿公开睡眠分期数据目录和分布">
+<title>公开睡眠数据 | 眠屿 Sleep Isle</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1322;--panel:#141e30;--line:#314057;--text:#eaf0fa;--muted:#acbed4;--mint:#a3e5cb}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% 0,#173849 0,transparent 42rem),var(--bg);color:var(--text);font:16px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}a{color:var(--mint);text-underline-offset:.22em}a:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:4px}main,header{width:min(1100px,calc(100% - 36px));margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--line)}nav,.downloads{display:flex;gap:16px;flex-wrap:wrap}nav a{text-decoration:none}h1{font-size:clamp(2.4rem,7vw,4.5rem);margin:0;line-height:1.13}h2{margin:0 0 12px;font-size:1.35rem}.hero{padding:48px 0 30px}.hero p,.sub{color:var(--muted)}.downloads a{border:1px solid var(--line);padding:8px 13px;border-radius:8px;text-decoration:none}.downloads a:first-child{background:var(--mint);color:#102b28;font-weight:700}.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.card strong{display:block;color:var(--mint);font-size:1.8rem}.card span{color:var(--muted)}.main-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}.panel{min-width:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.toolbar label{display:grid;gap:4px;color:var(--muted);font-size:.9rem}select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px;max-width:100%}.stage{display:grid;grid-template-columns:2.4rem 1fr 4rem;gap:10px;align-items:center;margin:10px 0;font-variant-numeric:tabular-nums}.stage output{text-align:right}meter{width:100%;height:15px;accent-color:var(--mint)}.source+.source{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.source p{margin:4px 0}.sub{font-size:.91rem}@media(max-width:720px){.main-grid{grid-template-columns:1fr}.hero{padding-top:34px}.card{padding:11px}.card strong{font-size:1.4rem}}
+</style>
+</head>
+<body>
+<header><strong>眠屿 Sleep Isle</strong><nav aria-label="页面导航"><a href="./index.html">睡眠工作台</a><a href="./research.html">模型评估</a><a href="./data.html" aria-current="page">公开数据</a></nav></header>
+<main>
+<section class="hero"><h1>公开睡眠数据</h1><p>浏览 PhysioNet 人工分期标注，按数据集或记录查看 30 秒窗口分布。</p>
+<div class="downloads"><a href="./交付包_数据库与代码/眠屿睡眠数据库_含公开标注.xlsx" download>下载 Excel</a><a href="./交付包_数据库与代码/artifacts/mianyu_sleep.db" download>下载 SQLite</a></div></section>
+<section class="overview" aria-label="数据概览">
+<div class="card"><strong id="datasets"></strong><span>数据集</span></div><div class="card"><strong id="nights"></strong><span>记录</span></div><div class="card"><strong id="epochs"></strong><span>30 秒窗口</span></div></section>
+<div class="main-grid">
+<section class="panel"><h2>睡眠阶段分布</h2>
+<div class="toolbar"><label>数据集<select id="dataset"><option value="">全部数据集</option></select></label><label>记录<select id="recording"><option value="">全部记录</option></select></label></div>
+<div id="distribution" aria-live="polite"></div><p class="sub" id="filtered"></p>
+</section>
+<section class="panel"><h2>数据来源和许可</h2><div id="sources"></div><p class="sub">旧版 3、4 期合并为 N3。人工标注未参与原 DREAMT 模型评估。</p></section>
+</div>
+</main>
+<script src="data-summary.js"></script><script src="data-view.js"></script>
+</body>
+</html>

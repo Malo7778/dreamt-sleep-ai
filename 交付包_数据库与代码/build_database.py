@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import json
 import sqlite3
+from open_sleep_annotations import load_open_annotations
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -138,7 +139,7 @@ def main():
             ('built_at_utc', datetime.now(timezone.utc).isoformat()),
             ('generated_by', 'build_database.py'),
             ('synthetic_data_used', 'false'),
-            ('source_note', 'All rows derived from real DREAMT training artifacts; no simulated records.'),
+            ('source_note', 'DREAMT evaluation artifacts and public sleep annotations; no simulated records.'),
             ('artifact_data_provenance_sha256', sha256_file(prov_path)),
             ('artifact_metrics_sha256', sha256_file(metrics_path)),
             ('artifact_comparison_sha256', sha256_file(comp_path)),
@@ -237,6 +238,7 @@ def main():
                 matrix_rows,
             )
 
+        load_open_annotations(conn)
         conn.commit()
         print(f'Built real database: {db_path}')
         print(f'  subjects: {len(subject_rows)}  |  history: {len(metrics["history"])}  |  models: {len(models)}')
