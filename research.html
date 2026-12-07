@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="眠屿 Sleep Isle 的 DREAMT 睡眠分期模型评估看板">
+<title>眠屿 Sleep Isle · 睡眠分期研究</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1420;--panel:#111f2f;--border:#2b4053;--text:#eaf3f8;--muted:#a9becd;--mint:#81e4cc;--blue:#a9b9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#173a45 0,transparent 40rem),var(--bg);color:var(--text);font:16px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--mint);text-underline-offset:.24em}header,main,footer{width:min(1100px,calc(100% - 36px));margin:auto}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:22px 0;border-bottom:1px solid var(--border)}header strong{font-size:1.2rem}header small{color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:1rem}nav a{text-decoration:none}header{flex-wrap:wrap}.hero{padding:54px 0 28px}.eyebrow{color:var(--mint);font-weight:650;letter-spacing:.12em}h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.1;margin:12px 0}h2{font-size:1.45rem;margin:0 0 .75rem}p{color:var(--muted);margin:.6rem 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card,.panel{border:1px solid var(--border);background:var(--panel);border-radius:15px;padding:19px}.card strong{display:block;font-size:1.8rem;color:var(--mint);font-variant-numeric:tabular-nums}.card span,.legend{color:var(--muted)}.dashboard{display:grid;grid-template-columns:1fr 1.08fr;gap:16px;margin:18px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid var(--border);padding:.65rem .45rem;white-space:nowrap}thead th{color:var(--muted);font-size:.875rem}select{font:inherit;padding:.35rem .6rem;border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--text)}label{display:flex;gap:.5rem;align-items:center}.legend{display:flex;gap:.8rem;flex-wrap:wrap;margin:.75rem 0;font-size:.875rem}.swatch{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.3rem}.chart-row{display:grid;grid-template-columns:2rem 1fr;gap:.45rem;align-items:center;margin:.55rem 0}.series{display:grid;gap:3px}.track{display:grid;grid-template-columns:minmax(0,1fr) 3.8rem;gap:.45rem;align-items:center;font-size:.875rem}.bar{height:.55rem;background:#29394a;border-radius:5px;overflow:hidden}.bar span{display:block;height:100%;border-radius:5px}.note{border-left:3px solid var(--mint)}footer{padding:24px 0 38px;color:var(--muted)}@media(max-width:790px){.dashboard{grid-template-columns:1fr}}@media(max-width:520px){.cards{grid-template-columns:1fr}.card strong{display:inline;margin-right:.65rem}header small{display:none}.hero{padding-top:35px}}
+</style>
+</head>
+<body>
+<header><strong>眠屿 <small>Sleep Isle</small></strong><nav aria-label="页面导航"><a href="./index.html">睡眠工作台</a><a href="#models">模型对比</a><a href="#stages">睡眠阶段</a><a href="#source">数据说明</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">DREAMT 研究看板</div><h1>睡眠分期模型评估</h1><p>在同一批测试受试者的 30 秒窗口上，对比 Transformer 与随机森林的表现。</p></section>
+<section class="cards" aria-label="评估概览" id="summary"></section>
+<div class="dashboard">
+<section class="panel" id="models"><h2>整体性能</h2><div class="scroll"><table><thead><tr><th>模型</th><th>准确率</th><th>平衡准确率</th><th>宏平均 F1</th><th>加权 F1</th></tr></thead><tbody id="overall"></tbody></table></div></section>
+<section class="panel" id="stages"><h2>逐阶段表现</h2><label>指标 <select id="metric"><option value="f1">F1</option><option value="recall">召回率</option><option value="precision">精确率</option></select></label><div id="legend" class="legend"></div><div id="chart" aria-live="polite"></div></section>
+</div>
+<section class="panel note" id="source"><h2>数据说明</h2><p id="source-detail"></p><p>这是一次小规模探索性评估。N3 阶段只有 30 个测试窗口，两种模型的召回率均为 0。结果仅供研究参考。</p><a href="https://huggingface.co/datasets/bsaenz/dreamt">查看 DREAMT 数据集</a></section>
+</main>
+<footer>眠屿 Sleep Isle</footer>
+<script>
+const data = {"models":[{"model":"transformer","balanced_accuracy":0.31071958347841433,"macro_f1":0.3018666114990832,"accuracy":0.44874274661508706,"weighted_f1":0.46200453658469254},{"model":"random_forest","balanced_accuracy":0.2945534505407577,"macro_f1":0.28746988551795516,"accuracy":0.44148936170212766,"weighted_f1":0.4529351365042428}],"stages":[{"model":"transformer","stage":"W","precision":0.620583717357911,"recall":0.5219638242894057,"f1":0.5670175438596491,"support":774},{"model":"transformer","stage":"N1","precision":0.2299168975069252,"recall":0.3656387665198238,"f1":0.282312925170068,"support":227},{"model":"transformer","stage":"N2","precision":0.5380507343124166,"recall":0.49326805385556916,"f1":0.5146871008939975,"support":817},{"model":"transformer","stage":"N3","precision":0,"recall":0,"f1":0,"support":30},{"model":"transformer","stage":"R","precision":0.1254125412541254,"recall":0.17272727272727273,"f1":0.14531548757170173,"support":220},{"model":"random_forest","stage":"W","precision":0.6048265460030166,"recall":0.5180878552971576,"f1":0.5581071677105081,"support":774},{"model":"random_forest","stage":"N1","precision":0.2103825136612022,"recall":0.3392070484581498,"f1":0.2596964586846543,"support":227},{"model":"random_forest","stage":"N2","precision":0.5359477124183006,"recall":0.5018359853121175,"f1":0.5183312262958281,"support":817},{"model":"random_forest","stage":"N3","precision":0,"recall":0,"f1":0,"support":30},{"model":"random_forest","stage":"R","precision":0.09124087591240876,"recall":0.11363636363636363,"f1":0.10121457489878542,"support":220}],"subjects":{"total":18,"test":3},"revision":"ab79e53"};
+const names = {transformer:'Transformer', random_forest:'随机森林'};
+const colors = {transformer:'var(--mint)', random_forest:'var(--blue)'};
+const stageNames = {W:'清醒',N1:'N1',N2:'N2',N3:'N3',R:'REM'};
+const percent = value => (value * 100).toFixed(2) + '%';
+const byId = id => document.getElementById(id);
+const best = data.models[0];
+const windows = data.stages.filter(row => row.model === best.model).reduce((sum, row) => sum + row.support, 0);
+byId('summary').innerHTML = [
+  [data.subjects.total, '研究受试者'],
+  [windows.toLocaleString('zh-CN'), '测试窗口'],
+  [percent(best.macro_f1), names[best.model] + ' 宏平均 F1']
+].map(([value, label]) => '<div class="card"><strong>' + value + '</strong><span>' + label + '</span></div>').join('');
+byId('overall').innerHTML = data.models.map(row =>
+  '<tr><th scope="row">' + names[row.model] + '</th>' +
+  ['accuracy','balanced_accuracy','macro_f1','weighted_f1'].map(key => '<td>' + percent(row[key]) + '</td>').join('') + '</tr>'
+).join('');
+byId('legend').innerHTML = data.models.map(({model}) =>
+  '<span><i class="swatch" style="background:' + colors[model] + '"></i>' + names[model] + '</span>'
+).join('');
+byId('source-detail').textContent = 'DREAMT 数据版本 ' + data.revision + '。本次评估使用 ' + data.subjects.test + ' 名测试受试者。网站数据来自眠屿 SQLite 快照中的汇总表。';
+function renderChart() {
+  const metric = byId('metric').value;
+  byId('chart').innerHTML = Object.entries(stageNames).map(([stage,label]) => {
+    const bars = data.models.map(({model}) => {
+      const row = data.stages.find(entry => entry.stage === stage && entry.model === model);
+      const value = percent(row[metric]);
+      return '<div class="track" aria-label="' + names[model] + ' ' + value + '"><div class="bar" aria-hidden="true"><span style="width:' + value + ';background:' + colors[model] + '"></span></div><span aria-hidden="true">' + value + '</span></div>';
+    }).join('');
+    return '<div class="chart-row"><strong>' + label + '</strong><div class="series">' + bars + '</div></div>';
+  }).join('');
+}
+byId('metric').addEventListener('change', renderChart);
+renderChart();
+</script>
+</body>
+</html>
+
